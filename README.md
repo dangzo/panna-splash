@@ -22,8 +22,8 @@ Slate is the dark pair. Its teal comes from the default openSUSE login screen.
 
 You need Plasma 6.
 
-**Geeko versions, from the KDE Store:** get
-[Panna Splash - Geeko](https://store.kde.org/p/2385806), or search for it in **System Settings →
+**From the KDE Store:** get [Panna Splash - Geeko](https://store.kde.org/p/2385806) or
+[Panna Splash - Slimbook](https://store.kde.org/p/2385807), or search for them in **System Settings →
 Colors & Themes → Splash Screen → Get New…**.
 
 **All of them**, from a clone of this repository:
