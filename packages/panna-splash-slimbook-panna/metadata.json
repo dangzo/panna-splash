@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Id": "panna-splash-slimbook-panna",
+        "Name": "Slimbook Panna",
+        "Description": "Slimbook splash screen in panna and soft sage",
+        "Authors": [
+            {
+                "Name": "dangz0"
+            }
+        ],
+        "License": "GPL-3.0-or-later",
+        "Version": "1.0.0",
+        "Website": "https://github.com/dangzo/panna-splash"
+    },
+    "X-Plasma-APIVersion": "2"
+}

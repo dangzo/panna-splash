@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Id": "panna-splash-geeko-slate",
+        "Name": "Geeko Slate",
+        "Description": "openSUSE Tumbleweed splash screen from login teal to slate",
+        "Authors": [
+            {
+                "Name": "dangz0"
+            }
+        ],
+        "License": "GPL-3.0-or-later",
+        "Version": "1.0.0",
+        "Website": "https://github.com/dangzo/panna-splash"
+    },
+    "X-Plasma-APIVersion": "2"
+}
