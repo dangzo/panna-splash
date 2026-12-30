@@ -3,14 +3,14 @@
     "KPlugin": {
         "Id": "panna-splash-geeko-icy",
         "Name": "Geeko Icy",
-        "Description": "Splash screen for openSUSE Tumbleweed, in neutral icy white",
+        "Description": "Splash screen for openSUSE, in neutral icy white",
         "Authors": [
             {
                 "Name": "dangz0"
             }
         ],
         "License": "GPL-3.0-or-later",
-        "Version": "1.0.1",
+        "Version": "1.1.0",
         "Website": "https://github.com/dangzo/panna-splash"
     },
     "X-Plasma-APIVersion": "2"

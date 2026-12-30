@@ -10,8 +10,9 @@ for dir in packages/*/; do
     id=$(basename "$dir")
     cp -r "$dir" "$tmp/$id"
     mkdir "$tmp/$id/LICENSES"
-    cp LICENSES/GPL-3.0-or-later.txt LICENSES/CC-BY-SA-4.0.txt "$tmp/$id/LICENSES/"
-    if [[ $id == *geeko* ]]; then cp LICENSES/BSD-3-Clause-SUSE.txt "$tmp/$id/LICENSES/"; fi
+    licenses=(GPL-3.0-or-later CC-BY-SA-4.0)
+    if [[ $id == *geeko* ]]; then licenses=(GPL-3.0-or-later CC-BY-SA-3.0 BSD-3-Clause-SUSE); fi
+    for license in "${licenses[@]}"; do cp "LICENSES/$license.txt" "$tmp/$id/LICENSES/"; done
     version=$(sed -n 's/.*"Version": "\(.*\)".*/\1/p' "$dir/metadata.json")
     tar -C "$tmp" --sort=name --owner=0 --group=0 --numeric-owner --mtime='2026-01-01 UTC' \
         -cf - "$id" | gzip -9n > "dist/$id-$version.tar.gz"

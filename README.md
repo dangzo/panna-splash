@@ -1,22 +1,22 @@
 # Panna Splash
 
-Quiet, light splash screens for KDE Plasma 6, with the openSUSE Tumbleweed or the Slimbook logo.
+Quiet, misty splash screens for KDE Plasma 6, with the openSUSE Geeko or the Slimbook logo.
 
-![Panna, latte and icy, with both logos](screenshots/overview.jpg)
+![Panna, latte, icy and slate, with both logos](screenshots/overview.jpg)
 
 The backdrop is there from the first frame, the logo fades in, and a thin line fills as Plasma
 loads. On the openSUSE versions, the towers also come into focus.
 
 ## Versions
 
-| | For openSUSE Tumbleweed | For Slimbook |
+| | For openSUSE | For Slimbook |
 | --- | --- | --- |
 | **Panna** | [Geeko Panna](screenshots/geeko-panna.jpg) | [Slimbook Panna](screenshots/slimbook-panna.jpg) |
 | **Latte** | [Geeko Latte](screenshots/geeko-latte.jpg) | [Slimbook Latte](screenshots/slimbook-latte.jpg) |
 | **Icy** | [Geeko Icy](screenshots/geeko-icy.jpg) | [Slimbook Icy](screenshots/slimbook-icy.jpg) |
-| **Slate** | [Geeko Slate](screenshots/geeko-slate.jpg) | |
+| **Slate** | [Geeko Slate](screenshots/geeko-slate.jpg) | [Slimbook Slate](screenshots/slimbook-slate.jpg) |
 
-Geeko Slate is the dark one. It starts from the blurred teal of the default openSUSE login screen.
+Slate is the dark pair. Its teal comes from the default openSUSE login screen.
 
 ## Install
 
@@ -31,7 +31,7 @@ You need Plasma 6.
 **Just one**, from an archive:
 
 ```bash
-kpackagetool6 --type Plasma/LookAndFeel --install panna-splash-geeko-latte-1.0.1.tar.gz
+kpackagetool6 --type Plasma/LookAndFeel --install panna-splash-geeko-latte-1.1.0.tar.gz
 ```
 
 Then choose it in **System Settings → Colors & Themes → Splash Screen**.
@@ -69,12 +69,11 @@ The code is [GPL-3.0-or-later](LICENSE). The artwork keeps the license of its so
 | Artwork | Source | License |
 | --- | --- | --- |
 | Towers | Default openSUSE wallpaper, [openSUSE/branding](https://github.com/openSUSE/branding), © 2018 SUSE | [BSD-3-Clause](LICENSES/BSD-3-Clause-SUSE.txt) |
-| Tumbleweed logo | [openSUSE/distribution-logos](https://github.com/openSUSE/distribution-logos) | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
+| Geeko button | [openSUSE/artwork](https://github.com/openSUSE/artwork/tree/master/logos/buttons) | [CC-BY-SA-3.0](LICENSES/CC-BY-SA-3.0.txt) |
 | Misty hills | [Xen theme](https://github.com/atalhatabak/xen-kde-theme) by atalhatabak, from the North wallpaper by Andrey Koshelev ([Manjaro Breath](https://gitlab.manjaro.org/artwork/themes/breath)) | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
 | Slimbook logo | [Slimbook-Team/slimbook_service](https://github.com/Slimbook-Team/slimbook_service) | [GPL-3.0](LICENSE) |
 
-The backdrops were recoloured, the Tumbleweed logo is set in flat shades of gray, and the Slimbook
-logo's canvas was cropped.
+The backdrops and the Geeko button were recoloured, and the Slimbook logo's canvas was cropped.
 Each package has the details in `contents/splash/images/CREDITS.md`.
 
 This is an unofficial community project. It is not affiliated with or endorsed by SUSE, the openSUSE

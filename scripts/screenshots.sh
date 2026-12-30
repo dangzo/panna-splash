@@ -20,7 +20,7 @@ pids=()
 for dir in packages/*/; do shoot "$(basename "$dir")" & pids+=($!); done
 for pid in "${pids[@]}"; do wait "$pid"; done
 
-for tone in panna latte icy; do
+for tone in panna latte icy slate; do
     magick "$tmp/small-geeko-$tone.png" "$tmp/small-slimbook-$tone.png" +append -type TrueColor "$tmp/row-$tone.png"
 done
-magick "$tmp"/row-{panna,latte,icy}.png -append -type TrueColor -quality 92 screenshots/overview.jpg
+magick "$tmp"/row-{panna,latte,icy,slate}.png -append -type TrueColor -quality 92 screenshots/overview.jpg

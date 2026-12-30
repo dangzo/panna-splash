@@ -3,14 +3,14 @@
     "KPlugin": {
         "Id": "panna-splash-geeko-latte",
         "Name": "Geeko Latte",
-        "Description": "Splash screen for openSUSE Tumbleweed, in warm latte",
+        "Description": "Splash screen for openSUSE, in warm latte",
         "Authors": [
             {
                 "Name": "dangz0"
             }
         ],
         "License": "GPL-3.0-or-later",
-        "Version": "1.0.1",
+        "Version": "1.1.0",
         "Website": "https://github.com/dangzo/panna-splash"
     },
     "X-Plasma-APIVersion": "2"

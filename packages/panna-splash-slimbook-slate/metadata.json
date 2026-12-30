@@ -1,0 +1,17 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Id": "panna-splash-slimbook-slate",
+        "Name": "Slimbook Slate",
+        "Description": "Splash screen for Slimbook, in teal and slate",
+        "Authors": [
+            {
+                "Name": "dangz0"
+            }
+        ],
+        "License": "GPL-3.0-or-later",
+        "Version": "1.1.0",
+        "Website": "https://github.com/dangzo/panna-splash"
+    },
+    "X-Plasma-APIVersion": "2"
+}

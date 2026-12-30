@@ -3,14 +3,14 @@
     "KPlugin": {
         "Id": "panna-splash-geeko-panna",
         "Name": "Geeko Panna",
-        "Description": "Splash screen for openSUSE Tumbleweed, in panna and soft sage",
+        "Description": "Splash screen for openSUSE, in panna and soft sage",
         "Authors": [
             {
                 "Name": "dangz0"
             }
         ],
         "License": "GPL-3.0-or-later",
-        "Version": "1.0.1",
+        "Version": "1.1.0",
         "Website": "https://github.com/dangzo/panna-splash"
     },
     "X-Plasma-APIVersion": "2"
