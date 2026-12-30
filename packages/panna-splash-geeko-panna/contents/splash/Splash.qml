@@ -13,7 +13,7 @@ Rectangle {
     property int stage
 
     readonly property bool animated: Kirigami.Units.longDuration > 1
-    readonly property color ink: "#252b33"
+    readonly property color ink: "#2b2b2b"
     readonly property color slate: "#536578"
     readonly property real progress: Math.min(Math.max(stage, 0) / 6, 1)
 

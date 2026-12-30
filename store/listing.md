@@ -13,8 +13,8 @@ Quiet, light splash screens for Plasma 6, with the openSUSE Tumbleweed or the Sl
 
 Pick the file for the version you want:
 
-- Geeko Panna, Geeko Latte, Geeko Icy, Geeko Slate (openSUSE Tumbleweed logo)
-- Slimbook Panna, Slimbook Latte, Slimbook Icy (Slimbook logo)
+- Geeko Panna, Geeko Latte, Geeko Icy, Geeko Slate: for openSUSE Tumbleweed
+- Slimbook Panna, Slimbook Latte, Slimbook Icy: for Slimbook
 
 Then choose it in System Settings → Colors & Themes → Splash Screen.
 

@@ -9,7 +9,7 @@ loads. On the openSUSE versions, the towers also come into focus.
 
 ## Versions
 
-| | openSUSE Tumbleweed | Slimbook |
+| | For openSUSE Tumbleweed | For Slimbook |
 | --- | --- | --- |
 | **Panna** | [Geeko Panna](screenshots/geeko-panna.jpg) | [Slimbook Panna](screenshots/slimbook-panna.jpg) |
 | **Latte** | [Geeko Latte](screenshots/geeko-latte.jpg) | [Slimbook Latte](screenshots/slimbook-latte.jpg) |
@@ -31,7 +31,7 @@ You need Plasma 6.
 **Just one**, from an archive:
 
 ```bash
-kpackagetool6 --type Plasma/LookAndFeel --install panna-splash-geeko-latte-1.0.0.tar.gz
+kpackagetool6 --type Plasma/LookAndFeel --install panna-splash-geeko-latte-1.0.1.tar.gz
 ```
 
 Then choose it in **System Settings → Colors & Themes → Splash Screen**.
@@ -73,7 +73,8 @@ The code is [GPL-3.0-or-later](LICENSE). The artwork keeps the license of its so
 | Misty hills | [Xen theme](https://github.com/atalhatabak/xen-kde-theme) by atalhatabak, from the North wallpaper by Andrey Koshelev ([Manjaro Breath](https://gitlab.manjaro.org/artwork/themes/breath)) | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt) |
 | Slimbook logo | [Slimbook-Team/slimbook_service](https://github.com/Slimbook-Team/slimbook_service) | [GPL-3.0](LICENSE) |
 
-The backdrops and the Tumbleweed logo were recoloured, and the Slimbook logo's canvas was cropped.
+The backdrops were recoloured, the Tumbleweed logo is set in flat shades of gray, and the Slimbook
+logo's canvas was cropped.
 Each package has the details in `contents/splash/images/CREDITS.md`.
 
 This is an unofficial community project. It is not affiliated with or endorsed by SUSE, the openSUSE
